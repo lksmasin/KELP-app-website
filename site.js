@@ -219,6 +219,42 @@
     }
   }
 
+  // Linux Distribution Picker Modal (download.html)
+  const linuxModal = document.querySelector('[data-linux-modal]');
+  if (linuxModal) {
+    const openBtns = document.querySelectorAll('[data-open-linux-modal]');
+    const closeBtns = linuxModal.querySelectorAll('[data-linux-modal-close]');
+
+    const openLinuxModal = () => {
+      linuxModal.classList.add('open');
+      linuxModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      const firstOption = linuxModal.querySelector('.distro-option');
+      if (firstOption) firstOption.focus();
+    };
+
+    const closeLinuxModal = () => {
+      linuxModal.classList.remove('open');
+      linuxModal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+
+    openBtns.forEach((btn) => btn.addEventListener('click', openLinuxModal));
+    closeBtns.forEach((btn) => btn.addEventListener('click', closeLinuxModal));
+    linuxModal.addEventListener('click', (e) => {
+      if (e.target === linuxModal) closeLinuxModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && linuxModal.classList.contains('open')) {
+        closeLinuxModal();
+      }
+    });
+
+    if (window.location.hash === '#linux') {
+      openLinuxModal();
+    }
+  }
+
   // Dynamic GitHub Releases lookup (download.html) — supports both stable & beta prereleases
   const releaseRoot = document.querySelector('[data-releases-repo]');
   if (releaseRoot) {
@@ -245,10 +281,10 @@
           const asset = assets.find((a) => re.test(a.name));
           if (asset) {
             link.href = asset.browser_download_url;
-            const meta = document.querySelector(`[data-meta-for="${id}"]`);
-            if (meta && typeof asset.size === 'number' && asset.size > 0) {
-              const mb = (asset.size / (1024 * 1024)).toFixed(1);
-              meta.textContent = `${asset.name}  •  ${mb} MB`;
+            const sizeBadge = document.querySelector(`[data-size-for="${id}"]`);
+            if (sizeBadge && typeof asset.size === 'number' && asset.size > 0) {
+              const mb = Math.round(asset.size / (1024 * 1024));
+              sizeBadge.textContent = `${mb} MB`;
             }
             return;
           }
@@ -257,8 +293,11 @@
           link.href = release.html_url;
         }
       };
-      bind('dl-windows', [/windows.*\.msi$/i, /windows.*\.zip$/i]);
-      bind('dl-linux', [/linux.*\.deb$/i, /linux.*\.tar\.gz$/i, /linux.*\.zip$/i]);
+      bind('dl-windows', [/windows.*\.msi$/i]);
+      bind('dl-windows-zip', [/windows.*\.zip$/i]);
+      bind('dl-linux-deb', [/linux.*\.deb$/i]);
+      bind('dl-linux-rpm', [/linux.*\.rpm$/i]);
+      bind('dl-linux-tar', [/linux.*\.tar\.gz$/i]);
       bind('dl-android-tv', [/android-tv.*\.apk$/i]);
       bind('dl-android-mobile', [/android-mobile.*\.apk$/i]);
     };

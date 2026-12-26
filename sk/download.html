@@ -50,9 +50,9 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <div class="meta-eyebrow">Aktuálna verzia<span class="sep">•</span><span class="mono" data-latest-version>v7.0.0-beta.1</span></div>
+        <div class="meta-eyebrow">Aktuálna verzia<span class="sep">•</span><span class="mono" data-latest-version>v7.0.0-beta.3</span></div>
         <h1>Stiahnuť KELP</h1>
-        <p>Vyberte verziu pre svoje zariadenie. Všetky platformy spolupracujú cez šifrovanú synchronizáciu bez používateľského účtu.</p>
+        <p>Vyberte svoje zariadenie.</p>
       </div>
     </section>
 
@@ -65,12 +65,28 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 20h8M12 17v3"/></svg>
               <h2>Android a Android TV</h2>
             </div>
-            <p class="platform-desc">Verejne dostupné na Google Play aj ako priame APK pre telefóny, tablety a televízory s Android TV (Android 10 a novší).</p>
-            <div class="platform-meta">Google Play  •  Android 10+  •  APK</div>
+            <p class="platform-desc">Pre telefóny, tablety a televízory s Android TV.</p>
             <div class="platform-actions">
-              <a href="https://play.google.com/store/apps/details?id=page.kelp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Otvoriť na Google Play</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-android-tv">Stiahnuť APK pre Android TV</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-android-mobile">Stiahnuť APK pre Android mobil / tablet</a>
+              <a href="https://play.google.com/store/apps/details?id=page.kelp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none"/></svg>
+                Inštalovať z Google Play
+              </a>
+              <details class="platform-more">
+                <summary>
+                  Ručná inštalácia (APK)
+                  <svg class="icon icon-sm platform-more-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="platform-more-links">
+                  <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-android-tv.apk" target="_blank" rel="noopener noreferrer" class="platform-sub-btn" id="dl-android-tv">
+                    <span>Android TV (.apk)</span>
+                    <span class="dl-size" data-size-for="dl-android-tv">54 MB</span>
+                  </a>
+                  <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-android-mobile.apk" target="_blank" rel="noopener noreferrer" class="platform-sub-btn" id="dl-android-mobile">
+                    <span>Telefón a tablet (.apk)</span>
+                    <span class="dl-size" data-size-for="dl-android-mobile">57 MB</span>
+                  </a>
+                </div>
+              </details>
             </div>
           </article>
 
@@ -79,11 +95,13 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
               <h2>Windows</h2>
             </div>
-            <p class="platform-desc">Inštalátor MSI alebo prenosný ZIP balík pre 64-bitové Windows 10 a 11 vrátane pribaleného prehrávača.</p>
-            <div class="platform-meta" data-meta-for="dl-windows">Windows 10 / 11 (x64)  •  MSI / ZIP</div>
+            <p class="platform-desc">Inštalátor pre 64-bitové Windows 10 a 11.</p>
             <div class="platform-actions">
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-windows">Stiahnuť pre Windows</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>Všetky balíky (MSI, prenosný ZIP a SHA256)</a>
+              <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-windows-x64.msi" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-windows">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
+                Stiahnuť inštalátor (.msi)
+              </a>
+              <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-windows-x64-portable.zip" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-windows-zip">Prenosná verzia bez inštalácie (.zip)</a>
             </div>
           </article>
 
@@ -92,11 +110,13 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
               <h2>Linux</h2>
             </div>
-            <p class="platform-desc">Inštalačný balík DEB aj prenosný archív tar.gz pre 64-bitové linuxové distribúcie s natívnou podporou HiDPI.</p>
-            <div class="platform-meta" data-meta-for="dl-linux">Linux (x64)  •  DEB / tar.gz</div>
+            <p class="platform-desc">Vyberte balík podľa svojej distribúcie.</p>
             <div class="platform-actions">
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-linux">Stiahnuť pre Linux</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>Všetky balíky (DEB, tar.gz a SHA256)</a>
+              <button type="button" class="btn btn-primary btn-full" data-open-linux-modal>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
+                Vybrať distribúciu
+              </button>
+              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.3" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>Všetky súbory a kontrolné súčty</a>
             </div>
           </article>
 
@@ -111,24 +131,130 @@
           <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="text-link">Archív vydaní na GitHube</a>
         </div>
 
-        <article class="changelog-card">
-          <div class="changelog-head">
-            <h3>KELP 7.0.0-beta.1</h3>
-            <span class="mono section-sub">November 2026</span>
-          </div>
+        <div class="changelog-stack">
+          <article class="changelog-card is-latest">
+            <div class="changelog-head">
+              <div class="changelog-title-wrap">
+                <h3>KELP 7.0.0-beta.3</h3>
+                <span class="changelog-badge">Aktuálna</span>
+              </div>
+              <span class="mono section-sub">December 2026</span>
+            </div>
 
-          <ul class="changelog-list">
-            <li><strong>Úplne nový natívny základ:</strong> rýchlejší štart, plynulejšie prehliadanie katalógu a jednotný vývoj pre Android TV, Android telefóny/tablety, Windows a Linux.</li>
-            <li><strong>Rozšírená domovská obrazovka a žánrové filtre:</strong> nové rady (Práve v kinách, Chystané novinky, Práve vysielané, Pripravené offline), skutočné katalógy z nainštalovaných doplnkov a interaktívne filtrovanie podľa žánrov vo Filmoch aj Seriáloch.</li>
-            <li><strong>Kontrola aktualizácií v aplikácii a diagnostika:</strong> prepínanie Beta / Stable kanála s priamym stiahnutím aktualizácie, export anonymizovaných logov a Crash Reporter pre beta testerov.</li>
-            <li><strong>Záchranné otvorenie v externom prehrávači:</strong> dlhé podržanie OK / pravé tlačidlo myši vo výbere streamu aj na chybovej obrazovke prehrávača umožní prehrať stream vo VLC, mpv, MX Playeri či Nove.</li>
-            <li><strong>Desktopová ergonómia:</strong> pamätanie pozície, veľkosti a režimu okna naprieč monitormi, natívne mediálne klávesy (Linux MPRIS2 a Windows), ovládanie hlasitosti kolieskom myši a blokovanie uspania pri prehrávaní.</li>
-            <li><strong>Šifrovaná synchronizácia bez účtu a offline sťahovanie:</strong> párovanie cez QR / 6-znakový kód, odosielanie na TV, offline sťahovanie filmov, epizód aj celých sérií a Živá TV s EPG a archívom.</li>
-          </ul>
-        </article>
+            <ul class="changelog-list">
+              <li><strong>Natívne GPU prehrávanie na Desktope (4K bez sekania):</strong> vstavaný prehrávač novo automaticky deteguje GPU a spúšťa zero-copy akceleráciu (Intel VA-API / EGL, AMD a NVIDIA Vulkan / NVDEC, Windows D3D11VA), väčšiu 150 MB sieťovú cache s automatickým obnovením spojenia, rýchle kľúčové pretáčanie a ľahký prevod HDR farieb. V pokročilých nastaveniach možno ručne zvoliť výstup (GPU / GPU Next / SW), grafické API (Vulkan / OpenGL / Direct3D 11) aj HDR profil.</li>
+              <li><strong>Prehľadne prepracované Nastavenia na všetkých platformách:</strong> rozdelenie do 4 tematických skupín a 12–13 prehľadných kategórií v čistom OLED kartovom štýle, samostatná správa miestnych priečinkov, zvuku, dekodéra aj offline sťahovania a čitateľnejšie nastavenia doplnkov.</li>
+              <li><strong>Vlastné poradie doplnkov a inštalácia zo súboru:</strong> doplnky možno presúvať hore a dole podľa priority (vrátane zoradenia streamov podľa poradia doplnkov) a inštalovať aj z miestneho súboru <code>.json</code>.</li>
+              <li><strong>Podpora P2P torrent streamov:</strong> pridané priame P2P prehrávanie v desktopovej aj sideload Android verzii a podpora vlastného TorrServera naprieč platformami.</li>
+              <li><strong>Slovenské a české titulky, 16:9 náhľady a seriály:</strong> opravené kódovanie znakov s diakritikou (automatická detekcia UTF-8 / Windows-1250 / ISO-8859-2), 16:9 pozadia v Pokračovať v sledovaní aj Knižnici a spoľahlivé rozpoznanie dopozeraného seriálu.</li>
+              <li><strong>Synchronizácia, Živá TV a opravy stability:</strong> úspornejšia delta synchronizácia, oprava QR skenera na mobile a tlačidla Zavrieť v QR modale, oprava načítavania EPG u Xtream Codes, presun časovej mriežky Živej TV na začiatok lišty, tlačidlo Ukončiť aplikáciu v profilovom menu, oprava šetriča pri pauze, oprava názvu aplikácie v Google Play a oprava zamŕzania externého <code>mpv</code>.</li>
+            </ul>
+          </article>
+
+          <article class="changelog-card">
+            <div class="changelog-head">
+              <h3>KELP 7.0.0-beta.2</h3>
+              <span class="mono section-sub">December 2026</span>
+            </div>
+
+            <ul class="changelog-list">
+              <li><strong>Oddelené distribúcie pre Google Play a priame APK:</strong> balíky pre Google Play sú čisto bez oprávnenia na inštaláciu cudzích APK, zatiaľ čo sideload verzie zachovávajú priame aktualizácie vnútri aplikácie.</li>
+              <li><strong>Vylepšenia stability a diagnostiky:</strong> rozlíšenie distribučného kanála v diagnostických reportoch a plynulé aktualizácie naprieč Android TV, Android telefónmi aj Desktopom.</li>
+            </ul>
+          </article>
+
+          <article class="changelog-card">
+            <div class="changelog-head">
+              <h3>KELP 7.0.0-beta.1</h3>
+              <span class="mono section-sub">November 2026</span>
+            </div>
+
+            <ul class="changelog-list">
+              <li><strong>Úplne nový natívny základ:</strong> rýchlejší štart, plynulejšie prehliadanie katalógu a jednotný vývoj pre Android TV, Android telefóny/tablety, Windows a Linux.</li>
+              <li><strong>Rozšírená domovská obrazovka a žánrové filtre:</strong> nové rady (Práve v kinách, Chystané novinky, Práve vysielané, Pripravené offline), skutočné katalógy z nainštalovaných doplnkov a interaktívne filtrovanie podľa žánrov vo Filmoch aj Seriáloch.</li>
+              <li><strong>Kontrola aktualizácií v aplikácii a diagnostika:</strong> prepínanie Beta / Stable kanála s priamym stiahnutím aktualizácie, export anonymizovaných logov a Crash Reporter pre beta testerov.</li>
+              <li><strong>Záchranné otvorenie v externom prehrávači:</strong> dlhé podržanie OK / pravé tlačidlo myši vo výbere streamu aj na chybovej obrazovke prehrávača umožní prehrať stream vo VLC, mpv, MX Playeri či Nove.</li>
+              <li><strong>Desktopová ergonómia:</strong> pamätanie pozície, veľkosti a režimu okna naprieč monitormi, natívne mediálne klávesy (Linux MPRIS2 a Windows), ovládanie hlasitosti kolieskom myši a blokovanie uspania pri prehrávaní.</li>
+              <li><strong>Šifrovaná synchronizácia bez účtu a offline sťahovanie:</strong> párovanie cez QR / 6-znakový kód, odosielanie na TV, offline sťahovanie filmov, epizód aj celých sérií a Živá TV s EPG a archívom.</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
   </main>
+
+  <div class="distro-modal" data-linux-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="linux-modal-title">
+    <div class="distro-modal-card">
+      <div class="distro-modal-head">
+        <h2 id="linux-modal-title">Vyberte linuxovú distribúciu</h2>
+        <button type="button" class="icon-btn" data-linux-modal-close aria-label="Zavrieť">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <p class="distro-modal-sub">Stiahne sa 64-bitový balík pre vašu distribúciu.</p>
+
+      <div class="distro-list">
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.deb" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-deb">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="6.2"/>
+              <circle cx="12" cy="3.8" r="1.8" fill="currentColor" stroke="none"/>
+              <circle cx="4.9" cy="16.1" r="1.8" fill="currentColor" stroke="none"/>
+              <circle cx="19.1" cy="16.1" r="1.8" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Ubuntu / Debian</span>
+            <span class="distro-family">Linux Mint, Pop!_OS, Zorin, Elementary</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.deb</span>
+            <span class="distro-size" data-size-for="dl-linux-deb">98 MB</span>
+          </span>
+        </a>
+
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.rpm" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-rpm">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="9" ry="9"/>
+              <path d="M12.5 16.5V9.5a2.5 2.5 0 0 1 5 0M9 12.5h6"/>
+              <circle cx="9.5" cy="15" r="2.2"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Fedora / openSUSE</span>
+            <span class="distro-family">Fedora, Nobara, RHEL, Rocky, Alma</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.rpm</span>
+            <span class="distro-size" data-size-for="dl-linux-rpm">98 MB</span>
+          </span>
+        </a>
+
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.tar.gz" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-tar">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3L4 20c2.6-1.4 4.8-2.1 6.6-2.3a2.4 2.4 0 0 1 2.8 0c1.8.2 4 .9 6.6 2.3L12 3z"/>
+              <path d="M10.4 12.4c1 .4 2.2.4 3.2 0"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Arch / ostatné distribúcie</span>
+            <span class="distro-family">Arch, Manjaro, CachyOS, EndeavourOS, prenosný archív</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.tar.gz</span>
+            <span class="distro-size" data-size-for="dl-linux-tar">108 MB</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="distro-modal-foot">
+        <span>Vyžaduje systémovú knižnicu <code>libmpv</code></span>
+        <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.3" target="_blank" rel="noopener noreferrer" data-release-page-link>SHA256 súčty</a>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">

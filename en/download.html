@@ -50,9 +50,9 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <div class="meta-eyebrow">Latest release<span class="sep">•</span><span class="mono" data-latest-version>v7.0.0-beta.1</span></div>
+        <div class="meta-eyebrow">Latest release<span class="sep">•</span><span class="mono" data-latest-version>v7.0.0-beta.3</span></div>
         <h1>Download KELP</h1>
-        <p>Choose the build for your device. Every platform stays in sync via end-to-end encrypted pairing without an account.</p>
+        <p>Choose your device.</p>
       </div>
     </section>
 
@@ -65,12 +65,28 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 20h8M12 17v3"/></svg>
               <h2>Android &amp; Android TV</h2>
             </div>
-            <p class="platform-desc">Publicly available on Google Play and as direct sideload APKs for Android phones, tablets, and Android TV devices (Android 10+).</p>
-            <div class="platform-meta">Google Play  •  Android 10+  •  APK</div>
+            <p class="platform-desc">For phones, tablets, and Android TV devices.</p>
             <div class="platform-actions">
-              <a href="https://play.google.com/store/apps/details?id=page.kelp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Get on Google Play</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-android-tv">Download Android TV APK</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-android-mobile">Download Android Mobile / Tablet APK</a>
+              <a href="https://play.google.com/store/apps/details?id=page.kelp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none"/></svg>
+                Install from Google Play
+              </a>
+              <details class="platform-more">
+                <summary>
+                  Manual install (APK)
+                  <svg class="icon icon-sm platform-more-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="platform-more-links">
+                  <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-android-tv.apk" target="_blank" rel="noopener noreferrer" class="platform-sub-btn" id="dl-android-tv">
+                    <span>Android TV (.apk)</span>
+                    <span class="dl-size" data-size-for="dl-android-tv">54 MB</span>
+                  </a>
+                  <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-android-mobile.apk" target="_blank" rel="noopener noreferrer" class="platform-sub-btn" id="dl-android-mobile">
+                    <span>Phone &amp; tablet (.apk)</span>
+                    <span class="dl-size" data-size-for="dl-android-mobile">57 MB</span>
+                  </a>
+                </div>
+              </details>
             </div>
           </article>
 
@@ -79,11 +95,13 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
               <h2>Windows</h2>
             </div>
-            <p class="platform-desc">MSI installer or portable ZIP package for 64-bit Windows 10 and 11 with the media player library bundled in.</p>
-            <div class="platform-meta" data-meta-for="dl-windows">Windows 10 / 11 (x64)  •  MSI / ZIP</div>
+            <p class="platform-desc">Installer for 64-bit Windows 10 and 11.</p>
             <div class="platform-actions">
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-windows">Download for Windows</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>All packages (MSI, portable ZIP &amp; SHA256)</a>
+              <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-windows-x64.msi" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-windows">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
+                Download installer (.msi)
+              </a>
+              <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-windows-x64-portable.zip" target="_blank" rel="noopener noreferrer" class="platform-alt" id="dl-windows-zip">Portable archive without install (.zip)</a>
             </div>
           </article>
 
@@ -92,11 +110,13 @@
               <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
               <h2>Linux</h2>
             </div>
-            <p class="platform-desc">DEB package and portable tar.gz archive for 64-bit Linux distributions with automatic HiDPI scaling.</p>
-            <div class="platform-meta" data-meta-for="dl-linux">Linux (x64)  •  DEB / tar.gz</div>
+            <p class="platform-desc">Pick the package for your distribution.</p>
             <div class="platform-actions">
-              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="dl-linux">Download for Linux</a>
-              <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>All packages (DEB, tar.gz &amp; SHA256)</a>
+              <button type="button" class="btn btn-primary btn-full" data-open-linux-modal>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
+                Choose distribution
+              </button>
+              <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.3" target="_blank" rel="noopener noreferrer" class="platform-alt" data-release-page-link>All files &amp; SHA256 checksums</a>
             </div>
           </article>
 
@@ -111,24 +131,130 @@
           <a href="https://github.com/lksmasin/KELP-app/releases" target="_blank" rel="noopener noreferrer" class="text-link">Release archive on GitHub</a>
         </div>
 
-        <article class="changelog-card">
-          <div class="changelog-head">
-            <h3>KELP 7.0.0-beta.1</h3>
-            <span class="mono section-sub">November 2026</span>
-          </div>
+        <div class="changelog-stack">
+          <article class="changelog-card is-latest">
+            <div class="changelog-head">
+              <div class="changelog-title-wrap">
+                <h3>KELP 7.0.0-beta.3</h3>
+                <span class="changelog-badge">Latest</span>
+              </div>
+              <span class="mono section-sub">December 2026</span>
+            </div>
 
-          <ul class="changelog-list">
-            <li><strong>All-new native foundation:</strong> faster startup, smoother browsing, and a unified codebase across Android TV, Android phones and tablets, Windows, and Linux.</li>
-            <li><strong>Expanded Home, Movies &amp; Series discovery:</strong> new curated rows (Now in Theaters, Upcoming, On the Air, Offline Ready), live add-on catalogs, and interactive genre filter chips.</li>
-            <li><strong>In-app update checker &amp; diagnostics:</strong> Beta and Stable update channels with direct downloads, secret-redacted diagnostic log export, and startup Crash Reporter.</li>
-            <li><strong>External player rescue:</strong> long-press / right-click in the stream picker or use the player error screen to hand off playback to VLC, mpv, MX Player, or Nova.</li>
-            <li><strong>Desktop ergonomics:</strong> multi-monitor window state persistence, native OS media keys (Linux MPRIS2 &amp; Windows global hotkeys), mouse wheel volume, and display sleep inhibition.</li>
-            <li><strong>Account-free encrypted sync, offline downloads &amp; Live TV:</strong> QR / 6-character pairing, Send to TV, offline movie/season downloads, and Live TV with XMLTV EPG &amp; catch-up.</li>
-          </ul>
-        </article>
+            <ul class="changelog-list">
+              <li><strong>Native GPU playback on Desktop (smooth 4K remuxes):</strong> the built-in player now auto-detects your GPU and enables zero-copy hardware acceleration (Intel VA-API / EGL, AMD &amp; NVIDIA Vulkan / NVDEC, Windows D3D11VA), larger 150 MB network cache with automatic reconnect, fast keyframe seeking, and lightweight HDR tone-mapping. Advanced settings let you pick output (GPU / GPU Next / SW), graphics API (Vulkan / OpenGL / Direct3D 11), and HDR profile.</li>
+              <li><strong>Redesigned Settings across all platforms:</strong> reorganized into 4 clean groups and 12–13 focused categories with a calm OLED card layout, dedicated sections for local folders, audio, decoder, and offline storage, plus a cleaner add-on configuration screen.</li>
+              <li><strong>Custom add-on priority order &amp; file install:</strong> reorder add-ons up and down (with matching stream sorting) and install add-ons directly from local <code>.json</code> files.</li>
+              <li><strong>P2P torrent stream playback:</strong> added embedded P2P playback on Desktop and sideload Android builds alongside TorrServer support on all platforms.</li>
+              <li><strong>Subtitle encodings, 16:9 artwork &amp; completed series:</strong> fixed Central European subtitle character encoding (auto UTF-8 / Windows-1250 / ISO-8859-2), fixed 16:9 backdrop artwork in Continue Watching and Library, and stopped suggesting non-existent next episodes for finished series.</li>
+              <li><strong>Sync, Live TV &amp; stability fixes:</strong> delta-optimized sync, mobile QR scanner and QR modal Close button fixes, streaming Xtream XMLTV EPG loading, Live TV timeline toggle moved to the front, Exit App action in the profile drawer, pause screensaver fix, Google Play app name fix, and external <code>mpv</code> pipe-freeze fix.</li>
+            </ul>
+          </article>
+
+          <article class="changelog-card">
+            <div class="changelog-head">
+              <h3>KELP 7.0.0-beta.2</h3>
+              <span class="mono section-sub">December 2026</span>
+            </div>
+
+            <ul class="changelog-list">
+              <li><strong>Separated Google Play &amp; direct sideload distributions:</strong> Google Play bundles omit package-install permissions and self-updater code, while direct sideload APKs keep the full in-app updater.</li>
+              <li><strong>Stability &amp; diagnostics polish:</strong> distribution channel tracking in diagnostic exports and seamless in-place updates across Android TV, Android Mobile, and Desktop.</li>
+            </ul>
+          </article>
+
+          <article class="changelog-card">
+            <div class="changelog-head">
+              <h3>KELP 7.0.0-beta.1</h3>
+              <span class="mono section-sub">November 2026</span>
+            </div>
+
+            <ul class="changelog-list">
+              <li><strong>All-new native foundation:</strong> faster startup, smoother browsing, and a unified codebase across Android TV, Android phones and tablets, Windows, and Linux.</li>
+              <li><strong>Expanded Home, Movies &amp; Series discovery:</strong> new curated rows (Now in Theaters, Upcoming, On the Air, Offline Ready), live add-on catalogs, and interactive genre filter chips.</li>
+              <li><strong>In-app update checker &amp; diagnostics:</strong> Beta and Stable update channels with direct downloads, secret-redacted diagnostic log export, and startup Crash Reporter.</li>
+              <li><strong>External player rescue:</strong> long-press / right-click in the stream picker or use the player error screen to hand off playback to VLC, mpv, MX Player, or Nova.</li>
+              <li><strong>Desktop ergonomics:</strong> multi-monitor window state persistence, native OS media keys (Linux MPRIS2 &amp; Windows global hotkeys), mouse wheel volume, and display sleep inhibition.</li>
+              <li><strong>Account-free encrypted sync, offline downloads &amp; Live TV:</strong> QR / 6-character pairing, Send to TV, offline movie/season downloads, and Live TV with XMLTV EPG &amp; catch-up.</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
   </main>
+
+  <div class="distro-modal" data-linux-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="linux-modal-title">
+    <div class="distro-modal-card">
+      <div class="distro-modal-head">
+        <h2 id="linux-modal-title">Choose your Linux distribution</h2>
+        <button type="button" class="icon-btn" data-linux-modal-close aria-label="Close">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <p class="distro-modal-sub">Downloads the 64-bit package for your distribution.</p>
+
+      <div class="distro-list">
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.deb" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-deb">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="6.2"/>
+              <circle cx="12" cy="3.8" r="1.8" fill="currentColor" stroke="none"/>
+              <circle cx="4.9" cy="16.1" r="1.8" fill="currentColor" stroke="none"/>
+              <circle cx="19.1" cy="16.1" r="1.8" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Ubuntu / Debian</span>
+            <span class="distro-family">Linux Mint, Pop!_OS, Zorin, Elementary</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.deb</span>
+            <span class="distro-size" data-size-for="dl-linux-deb">98 MB</span>
+          </span>
+        </a>
+
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.rpm" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-rpm">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="9" ry="9"/>
+              <path d="M12.5 16.5V9.5a2.5 2.5 0 0 1 5 0M9 12.5h6"/>
+              <circle cx="9.5" cy="15" r="2.2"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Fedora / openSUSE</span>
+            <span class="distro-family">Fedora, Nobara, RHEL, Rocky, Alma</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.rpm</span>
+            <span class="distro-size" data-size-for="dl-linux-rpm">98 MB</span>
+          </span>
+        </a>
+
+        <a href="https://github.com/lksmasin/KELP-app/releases/download/v7.0.0-beta.3/KELP-7.0.0-beta.3-linux-x64.tar.gz" target="_blank" rel="noopener noreferrer" class="distro-option" id="dl-linux-tar">
+          <span class="distro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3L4 20c2.6-1.4 4.8-2.1 6.6-2.3a2.4 2.4 0 0 1 2.8 0c1.8.2 4 .9 6.6 2.3L12 3z"/>
+              <path d="M10.4 12.4c1 .4 2.2.4 3.2 0"/>
+            </svg>
+          </span>
+          <span class="distro-info">
+            <span class="distro-name">Arch / other distributions</span>
+            <span class="distro-family">Arch, Manjaro, CachyOS, EndeavourOS, portable archive</span>
+          </span>
+          <span class="distro-pkg">
+            <span class="distro-ext">.tar.gz</span>
+            <span class="distro-size" data-size-for="dl-linux-tar">108 MB</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="distro-modal-foot">
+        <span>Requires system <code>libmpv</code></span>
+        <a href="https://github.com/lksmasin/KELP-app/releases/tag/v7.0.0-beta.3" target="_blank" rel="noopener noreferrer" data-release-page-link>SHA256 checksums</a>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
